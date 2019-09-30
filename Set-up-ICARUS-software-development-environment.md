@@ -1,10 +1,10 @@
 ## 0. Connect to the ICARUS machine
-To access the Fermilab machine, we use [kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)).
+To access the Fermilab machine, we use [kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)). So we will `kinit` first.
 
 0. kinit $USER@FNAL.GOV
 1. ssh $USER@icarusbuild01.fnal.gov
 
-`icarusbuild01` is a physical server with real local space in `/scratch` unlike all other machines used by the collaboration `icarusgpvm0X` where X = 1..N. On these machines people use `/icarus/data` and `/icarus/app` but the space is small and you can crush the filesystem. We will be using `/scratch` on `icarusbuild01` machine.
+`icarusbuild01` is not the only option: you can log into `icarusgpvm0X` (where X is an integer starting from 1) as well. In this tutorial we use `icarusbuild01` exclusively, which is a physical server with real local space in `/scratch` unlike all other machines. In the following instruction we use `/scratch` space which is a local physical disk available on `icarusbuild01` machine only. If you are using other machines, try to use `/icarus/data` or `/icarus/app`. These paths are also available on `icarusbuild01` but slower as they are network mounted vs. `/scratch` is a local disk. For building a software, this makes a significant difference. 
 
 ## 1. Setup your workspace
 2. Create a space under `/scratch/icarus/$USER`
