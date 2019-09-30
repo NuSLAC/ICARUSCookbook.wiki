@@ -8,6 +8,7 @@ To access the Fermilab machine, we use [kerberos](https://en.wikipedia.org/wiki/
 
 ## 1. Setup your workspace
 2. Create a space under `/scratch/icarus/$USER`
+ * Time to time, please check space usage: `du -hs /scratch/icarus/$USER` or `df -h /scratch` 
 3. Copy setup scripts: `scp -r /pnfs/icarus/persistent/users/kterao/setup /scratch/icarus/$USER/`
 	
 4. Modify setup/setup.sh script: EDITOR and MY_LARSOFT_VERSION to latest
