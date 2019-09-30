@@ -6,7 +6,7 @@
 
 ## 1. Setup your workspace
 2. Create a space under `/scratch/icarus/xxx`
-3. Copy setup scripts: `scp -r /scratch/icarus/ldomine/setup /scratch/icarus/xxx/`
+3. Copy setup scripts: `scp -r /pnfs/icarus/persistent/users/kterao/setup /scratch/icarus/xxx/`
 	
 4. Modify setup/setup.sh script: EDITOR and MY_LARSOFT_VERSION to latest
 5. `cd /scratch/icarus/xxx && source setup/setup.sh` will create a directory `mrbdev_vxx_xx_xx` depending on your larsoft version.
