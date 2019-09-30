@@ -1,4 +1,6 @@
 ## 0. Connect to the ICARUS machine
+To access the Fermilab machine, we use [kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)).
+
 0. kinit $USER@FNAL.GOV
 1. ssh $USER@icarusbuild01.fnal.gov
 
