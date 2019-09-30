@@ -19,6 +19,11 @@ To access the Fermilab machine, we use [kerberos](https://en.wikipedia.org/wiki/
   * `$MRB_BUILDDIR` ... the build directory, `mrbdev_vXX_YY_ZZ/build*` that will be created upon attempt to build the local installation. Useful for `make --directory=$MRB_BUILDDIR` to initiate the local build.
   * `$MRB_INSTALL` ... the install directory, `mrbdev_vXX_YY_ZZ/localProducts*` that you will need to `tar` for the grid job submission.
   * `$MRB_SOURCE` ... the software download directory. (ex. `mrb g icaruscode`)
+  * Once you checkout the software, install with `mrb i -jN` (-jNUMBER denotes the number of parallel processes reserved during installation)
+  * `mrbsetenv`: checks product dependencies. 
+
+`printenv | grep LAR`
+
 These shell environment variables are set upon `mrbsetenv`. **Any time you connect to the machine, begin with `source /scratch/icarus/$USER/setup/setup.sh`.** Then you might do `mrbsetenv` for completion.
 
  * KAZU please explain ups list command
