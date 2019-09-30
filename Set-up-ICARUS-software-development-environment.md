@@ -12,6 +12,7 @@ To access the Fermilab machine, we use [kerberos](https://en.wikipedia.org/wiki/
 3. Copy setup scripts: `scp -r /pnfs/icarus/persistent/users/kterao/setup /scratch/icarus/$USER/`
 	
 4. Modify setup/setup.sh script: EDITOR and MY_LARSOFT_VERSION to latest
+### KAZU please explain how to get latest version.
 5. `cd /scratch/icarus/$USER && source setup/setup.sh` will create a directory `mrbdev_vXX_YY_ZZ` depending on your larsoft version. This is the top directory of your local software development area. You can access this directory and some related important directories by the following shell environment variables:
   * `$MRB_TOP` ... `mrbdev_vXX_YY_ZZ` directory
   * `$MRB_BUILDDIR` ... the build directory, `mrbdev_vXX_YY_ZZ/build*` that will be created upon attempt to build the local installation. Useful for `make --directory=$MRB_BUILDDIR` to initiate the local build.
