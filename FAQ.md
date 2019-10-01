@@ -1,5 +1,5 @@
 <a href="WhatIsUPS"></a>
-<strong><span style="color:blue;">What is `ups`?</span></strong>
+<h2 style="color:blue">What is `ups`?</h2>
 
 In short, it is a Fermilab-specific software package management system, so kind of like `yum`, `apt`, or `pip`. The difference is that it's only useful within Fermilab experiments. That's a huge difference. If you want to read details, here is [a 39 chapters long manual](https://cdcvs.fnal.gov/redmine/projects/ups/wiki/ReferenceManual) (no I've never read, in fact, I just discovered). Some `ups` commands are useful for your daily development lives and worth noting below.
 *  `ups list -aK+` will list ALL packages and versions that are available for you to set up.
